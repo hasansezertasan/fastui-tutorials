@@ -22,7 +22,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Re-render drifted fragments
-        uses: hasansezertasan/cobo@1acfd57dbd67a6de4508a0924504cb5d5d5c15e0  # v0.6.0
+        uses: hasansezertasan/cobo@dd28472d0041079252649484ebbcbb72a160ad6c  # v0.6.1
         with:
           # Conventional Branch name, so branch-name linting accepts the update PR.
           branch: chore/update-cobo-fragments
