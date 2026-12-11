@@ -9,31 +9,31 @@ eol = "lf"
   [[fragment.files]]
   name = "macOS"
   path = "Global/macOS.gitignore"
-  commit = "5e329a286aeb62cf9f7ffa6cf8721c4c3caae5b4"
+  commit = "34e7fdd2349595fbbdfa2fb4958a1bd2fb0d9303"
   blob = "e5328c061b39eb6a3ab3a4310a2a0a0dfb3b2ec8"
 
   [[fragment.files]]
   name = "Windows"
   path = "Global/Windows.gitignore"
-  commit = "5e329a286aeb62cf9f7ffa6cf8721c4c3caae5b4"
+  commit = "34e7fdd2349595fbbdfa2fb4958a1bd2fb0d9303"
   blob = "84bffec74db3273565f4c9b3e9ffcc216cec1611"
 
   [[fragment.files]]
   name = "Linux"
   path = "Global/Linux.gitignore"
-  commit = "5e329a286aeb62cf9f7ffa6cf8721c4c3caae5b4"
-  blob = "35ea8c67239c3542d012454da948096a52d1bf06"
+  commit = "34e7fdd2349595fbbdfa2fb4958a1bd2fb0d9303"
+  blob = "bf62b878c1f32bef9cb6ff4d4fe2dbaab65b30f1"
 
   [[fragment.files]]
   name = "VisualStudioCode"
   path = "Global/VisualStudioCode.gitignore"
-  commit = "5e329a286aeb62cf9f7ffa6cf8721c4c3caae5b4"
+  commit = "34e7fdd2349595fbbdfa2fb4958a1bd2fb0d9303"
   blob = "12ee62bbb7c5fb3449386f0580fe3ca09a64d173"
 
   [[fragment.files]]
   name = "Python"
   path = "Python.gitignore"
-  commit = "5e329a286aeb62cf9f7ffa6cf8721c4c3caae5b4"
+  commit = "34e7fdd2349595fbbdfa2fb4958a1bd2fb0d9303"
   blob = "2a58ecc113325340e28eaeb5cca80d48740f4006"
 
 [[fragment]]
